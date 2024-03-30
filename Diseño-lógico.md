@@ -13,5 +13,10 @@ Una vez sabiendo cuantas entradsa y salidas tenemos, se procedio a hacer una tab
 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | 0 |
 
+Ahora bien, teniendo la tabla de verdad se pudó obtener las ecuaciones del mapa de karnaugh. Gracias a la página referenciada en la bibliografia (1), obtivimos las ecuaciones las cuales son las siguientes.
 
-
+`H_1 = ABC'`
+`H_2 = AB'C'`
+`H_3 = ABC`
+`H_4 = A'B'C'`
+`H_5 = B'C + A'B`
