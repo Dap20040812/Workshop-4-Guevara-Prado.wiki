@@ -8,4 +8,6 @@ Una vez teniendo las ecuaciones del mapa de karnaugh se pudo empezar a diseñar 
 
 Una vez sabiendo esto se puede diseñar el diagrama ladder de nuestro sistema tienendo los contactos como las entradas asignandolas a las variables A,B,C y las bobinas como las salidas asignadolas como H<sub>1</sub>, H<sub>2</sub>, H<sub>3</sub>, H<sub>4</sub>, H<sub>5</sub>.
 
+![image](https://github.com/Dap20040812/Workshop-4-Guevara-Prado/assets/78441763/4006f90d-21fa-426a-9a67-37271aaced11)
 
+El anterior digrama muestra como quedaría el diseño ladder final, el cual posteriormente implementamos en CodeSys, OpenPLC y con elemenos reales.
