@@ -1,0 +1,1 @@
+[1].  “Logic Circuit Simplification (SOP and pos),” Online Karnaugh map solver with circuit for up to 6 variables, http://32x8.com/index.html (accessed Apr. 1, 2024). 
